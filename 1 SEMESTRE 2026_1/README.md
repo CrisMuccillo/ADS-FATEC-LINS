@@ -130,9 +130,9 @@ Nesta etapa, o projeto não contempla a implementação do sistema.
 
 Faculdade de Tecnologia de Lins – FATEC Lins
 
-Curso Superior de Tecnologia em Análise e Desenvolvimento de Sistemas.
+Curso Superior de Tecnologia em Análise e Desenvolvimento de Sistemas
 
-Projeto Integrador I – 2026.
+Projeto Integrador I – 2026
 
 ---
 
